@@ -28,3 +28,5 @@ Abre `index.html` en el navegador. No necesita instalación ni build.
 - Tipografía temporal: Archivo (Google Fonts), en reemplazo de Univers.
 - Animaciones: entrada del hero, aparición de secciones al hacer scroll, contador de cifras y menú móvil. Se desactivan si el usuario tiene activada la opción de reducir movimiento.
 - El formulario de contacto aún no envía datos: falta definir el destino con Matrix.
+- Foto de "También te apoyamos con": Vitaly Gariev en Unsplash (licencia Unsplash, uso libre), virada a gris azulado según el manual. Reemplazar por foto propia del equipo cuando exista.
+- Foto de "Tecnología e IA": Vitaly Gariev en Unsplash (licencia Unsplash, uso libre), virada a gris azulado.
